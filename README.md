@@ -199,6 +199,14 @@ The smoke test covers health, registration, movie and show discovery, seat booki
 
 GitHub Actions runs the regression suite and a real MySQL-backed API smoke test on Node.js 20 and 22 for pushes and pull requests to `main`. You can also start a run manually from the Actions tab.
 
+## Project report
+
+The AeroPass academic project report documents the purpose, scope and implementation of the system. It includes the abstract and problem statement, project objectives, technology stack, three-layer system architecture, customer and administrator modules, relational database design, entity relationships, normalization and integrity rules, transactional seat booking, security considerations, a manual testing plan, current limitations, future enhancements and the conclusion.
+
+The report is prepared for **Yash Bansal (Roll No. 2501730230), B.Tech CSE (AI/ML), Section D**, for the subject **Database Management Systems (DBMS)** at **KR Mangalam University**. The report also clearly identifies payment processing as a demonstration-only step and distinguishes the current implementation from proposed future improvements.
+
+See the [Project Report (Markdown)](docs/PROJECT-REPORT.md) in this repository for the detailed written report.
+
 ## Project structure
 
 ```text
