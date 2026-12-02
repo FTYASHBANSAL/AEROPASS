@@ -608,8 +608,6 @@ These are proposed enhancements and should not be considered implemented in the 
 
 **Source Code:** [FTYASHBANSAL/AEROPASS](https://github.com/FTYASHBANSAL/AEROPASS)
 
-**Reference Project:** [MohitYadav-07/CinePass](https://github.com/MohitYadav-07/CinePass)
-
 ---
 
 ## 👨‍💻 Conclusion
