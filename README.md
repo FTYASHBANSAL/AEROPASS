@@ -17,7 +17,7 @@ The project demonstrates how a practical web application can combine responsive 
 | Department / Branch | **Computer Science and Engineering (CSE)** |
 | Specialisation | **Artificial Intelligence and Machine Learning (AI/ML)** |
 | Project title | **AeroPass — Cinema Ticket Booking Platform** |
-| Project category | Full-stack web application / Database-driven application |
+| Subject | **Database Management Systems (DBMS)** |
 
 ## Project overview
 
