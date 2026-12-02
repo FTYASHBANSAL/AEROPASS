@@ -285,6 +285,12 @@ Through the design and development of AeroPass, the project demonstrates practic
 - **Problem solving:** Addressing concurrent seat reservations and common booking workflow edge cases.
 - **Software engineering:** Maintaining documentation, using GitHub, writing tests and organising a project for future development.
 
+## Project completion declaration
+
+This is to declare that the **AeroPass — Cinema Ticket Booking Platform** academic project has been completed and prepared for submission by **Yash Bansal (Roll No. 2501730230)**, **B.Tech — Computer Science and Engineering (Artificial Intelligence and Machine Learning), Section D**, for the subject **Database Management Systems (DBMS)**. The project repository includes the application source code, database resources, supporting documentation and project report as part of the academic submission.
+
+**Project status:** Completed and submitted by Yash Bansal.
+
 ## Academic project summary
 
 AeroPass is an academic full-stack web application that demonstrates how a cinema reservation workflow can be digitised using modern web technologies and a relational database. It combines a customer booking experience with administrative tools and focuses on usability, data integrity, security fundamentals and maintainable implementation.
