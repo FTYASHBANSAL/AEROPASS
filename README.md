@@ -2,6 +2,12 @@
 
 AeroPass is a full-stack web application for discovering films, checking cinema screenings, selecting seats and managing ticket reservations. It is designed as a college-level full-stack and DBMS project and demonstrates the connection between a responsive user interface, a Node.js REST API and a MySQL relational database.
 
+## Student details
+- **Name:** Yash Bansal
+- **Roll No.:** 2501730230
+- **Course:** B.Tech CSE (AI/ML)
+- **Section:** D
+
 **Academic reference:** AeroPass is an original implementation inspired by the feature scope and architectural ideas of the public [CinePass reference project](https://github.com/MohitYadav-07/CinePass). The AeroPass source, database schema, user interface and documentation are maintained independently in this repository.
 
 **Payment notice:** Payment is simulated for demonstration. AeroPass records a booking confirmation in MySQL; it does not charge cards, process UPI, contact a bank or issue a real refund.
