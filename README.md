@@ -129,7 +129,7 @@ Install Node.js 18 or later, npm and MySQL 8 or later.
 ```bash
 git clone https://github.com/FTYASHBANSAL/AEROPASS.git
 cd AEROPASS
-npm ci
+npm install
 ```
 
 ### 3. Configure environment
