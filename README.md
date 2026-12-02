@@ -8,10 +8,6 @@ AeroPass is a full-stack web application for discovering films, checking cinema 
 - **Course:** B.Tech CSE (AI/ML)
 - **Section:** D
 
-**Academic reference:** AeroPass is an original implementation inspired by the feature scope and architectural ideas of the public [CinePass reference project](https://github.com/MohitYadav-07/CinePass). The AeroPass source, database schema, user interface and documentation are maintained independently in this repository.
-
-**Payment notice:** Payment is simulated for demonstration. AeroPass records a booking confirmation in MySQL; it does not charge cards, process UPI, contact a bank or issue a real refund.
-
 ## Project description
 AeroPass is intended to simplify the movie-ticket booking journey. A visitor can discover currently listed films, search by title or genre, create an account, browse upcoming screening times and theatres, inspect the seat map and reserve up to eight seats. The system creates a unique booking reference and stores the reservation against the signed-in customer. A customer can later open their booking history and cancel a confirmed reservation. The seat map derives availability from confirmed reservations, so cancelled seats become selectable again.
 
