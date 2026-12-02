@@ -288,4 +288,3 @@ AeroPass is an academic full-stack web application that demonstrates how a cinem
 
 ---
 
-*This repository is maintained as an educational project. Features described under “Future scope” are proposed enhancements, not claims about the current implementation.*
