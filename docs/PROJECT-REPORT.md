@@ -70,7 +70,7 @@ Customers can view their reservation reference, film, theatre, date, time, seats
 Signed-in users can submit a movie rating and optional comment. The database enforces a rating range and a unique user/movie review relationship.
 
 ### 7.7 Administration module
-Admin-protected APIs provide dashboard statistics, movie creation and booking summaries. The academic demo can promote a registered account to administrator by changing its role in MySQL Workbench. No universal admin password is shipped in the repository.
+The protected admin dashboard provides statistics, movie creation and archiving, screening creation, and booking/customer tables. Protected API endpoints also support movie updates and theatre creation; these two API operations do not currently have dedicated dashboard forms. The academic demo can promote a registered account to administrator by changing its role in MySQL Workbench. No universal admin password is shipped in the repository.
 
 ## 8. Database Design
 The principal entities are Users, Movies, Theatres, Shows, Bookings and Reviews.
@@ -110,7 +110,7 @@ Primary keys uniquely identify rows. Foreign keys protect relationships. Unique 
 For a public production deployment, add a persistent session store, HTTPS, CSRF protection, rate limiting, structured logging, secret rotation, strict CORS origins, backups, monitoring and a security review.
 
 ## 10. Test Plan
-1. Confirm the health endpoint returns a successful response and database connectivity.
+1. Confirm the health endpoint returns success and reports database='connected'; it executes SELECT 1 against MySQL.
 2. Register a new customer with a valid email and password.
 3. Attempt duplicate registration and confirm a conflict response.
 4. Sign out and sign back in.

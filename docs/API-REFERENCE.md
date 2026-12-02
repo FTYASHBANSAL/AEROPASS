@@ -3,7 +3,7 @@
 Base URL for local use: http://localhost:3000/api. JSON request bodies use Content-Type: application/json. Session-authenticated requests must preserve the session cookie returned by login or registration.
 
 ## Health and authentication
-- **GET /health** — confirms that the Express server responds and MySQL is reachable.
+- **GET /health** — executes `SELECT 1` against MySQL. Returns `{ "ok": true, "app": "AeroPass", "database": "connected" }` when both server and database are available; returns HTTP 500 if the database check fails.
 - **GET /me** — returns the current session user or null.
 - **POST /register** — body: { name, email, password }. Creates a customer and signs them in. Password must contain at least six characters.
 - **POST /login** — body: { email, password }. Starts a customer or administrator session.
@@ -26,14 +26,14 @@ The admin portal is available at http://localhost:3000/admin. All admin APIs req
 - **GET /admin/stats** — dashboard metrics.
 - **GET /admin/movies** — list all catalogue rows.
 - **POST /admin/movies** — create a movie.
-- **PUT /admin/movies/:id** — update movie details.
+- **PUT /admin/movies/:id** — update movie details through the protected API. There is no edit form in the current admin dashboard.
 - **DELETE /admin/movies/:id** — archive a movie by setting is_active to false.
 - **GET /admin/shows** — list screenings.
 - **POST /admin/shows** — create a screening.
 - **GET /admin/bookings** — inspect recent bookings with customer, movie, theatre and seat details.
 - **GET /admin/users** — inspect registered accounts.
 - **GET /admin/theatres** — list theatre locations.
-- **POST /admin/theatres** — add a theatre location.
+- **POST /admin/theatres** — add a theatre location through the protected API. There is no theatre-creation form in the current admin dashboard.
 
 ## Example requests
 Create a screening:

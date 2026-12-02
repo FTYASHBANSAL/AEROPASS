@@ -29,7 +29,7 @@ The application also includes a protected administration area. An administrator 
 - Add and archive movie catalogue entries.
 - Create screenings by movie, theatre, date, time, screen, ticket price and capacity.
 - Review recent bookings and registered accounts.
-- Admin APIs enforce the administrator role.
+- Admin APIs enforce the administrator role. Movie editing and theatre creation are available through the protected API, but do not currently have dashboard forms.
 
 ### DBMS concepts
 - Relational schema and ER relationships.
@@ -77,7 +77,7 @@ The application also includes a protected administration area. An administrator 
    npm install
    npm start
    ```
-7. Open http://localhost:3000. The admin portal is http://localhost:3000/admin.
+7. Open http://localhost:3000. The admin portal is http://localhost:3000/admin. See [Admin Guide](docs/ADMIN-GUIDE.md) for the exact dashboard workflow and the API-only operations.
 8. Check http://localhost:3000/api/health for the database health response.
 
 ## Create an administrator account
@@ -102,6 +102,7 @@ Sign in at /admin using that account.
 - [Detailed project report](docs/PROJECT-REPORT.md)
 - [ER diagram](docs/ER-DIAGRAM.md)
 - [API reference](docs/API-REFERENCE.md)
+- [Administrator guide](docs/ADMIN-GUIDE.md)
 - [College demo guide](docs/DEMO-GUIDE.md)
 - [DBMS query bank](database/queries.sql)
 

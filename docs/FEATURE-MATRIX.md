@@ -1,29 +1,29 @@
 # AeroPass Feature Matrix
 
-This checklist distinguishes the features present in the current AeroPass repository from capabilities that are intentionally outside the current academic build.
+This table describes what is available in the current repository. "Dashboard" means an administrator can use the visible form or table at `/admin`. "API only" means the protected endpoint exists, but there is no dedicated control for it on the dashboard.
 
-| Feature | Status | Notes |
+| Feature | Availability | Where it is available |
 |---|---|---|
-| Responsive movie catalogue | Implemented | Public landing page and movie cards |
-| Search and genre filter | Implemented | Browser-side filtering |
-| Customer registration/login | Implemented | bcrypt password hashes and sessions |
-| Movie showtime listing | Implemented | MySQL-backed screening records |
-| Theatre and screen details | Implemented | Theatre joins in show API |
-| Seat map and occupied seats | Implemented | Occupancy derived from confirmed bookings |
-| Booking reference | Implemented | Unique AeroPass booking code |
-| Booking history | Implemented | Restricted to signed-in customer |
-| Booking cancellation | Implemented | Cancelled booking no longer blocks seats |
-| Admin login protection | Implemented | Existing user must have admin role |
-| Admin dashboard | Implemented | /admin page |
-| Movie create/archive | Implemented | Admin APIs and dashboard |
-| Screening creation | Implemented | Admin form and API |
-| Booking/user oversight | Implemented | Admin tables |
-| Movie reviews | Implemented | API and relational table |
-| Live card/UPI payment | Not included | Payment must not be represented as live |
-| QR ticket validation | Not included | Future enhancement |
-| Coupon engine | Not included | Future enhancement |
-| Watchlist UI | Not included | Future enhancement |
-| Email/SMS notifications | Not included | Requires external provider |
-| Production cloud hosting | Not configured | Requires hosting/database accounts and secrets |
+| Responsive movie catalogue | Implemented | Customer website |
+| Search and genre filter | Implemented | Customer website |
+| Customer registration and login | Implemented | Customer website and authentication API |
+| Movie showtime listing | Implemented | Customer website and shows API |
+| Theatre and screen details | Implemented | Show data returned by API |
+| Seat map and occupied seats | Implemented | Customer booking flow |
+| Booking reference and history | Implemented | Customer booking flow |
+| Booking cancellation | Implemented | Customer booking flow |
+| Movie reviews | API implemented | Reviews API; review form is not part of the current UI |
+| Admin login protection | Implemented | Session role check on admin APIs |
+| Admin dashboard and summary metrics | Implemented | `/admin` |
+| Add and archive movies | Implemented | Admin dashboard |
+| Edit movie details | API only | `PUT /api/admin/movies/:id` |
+| Create screenings | Implemented | Admin dashboard |
+| View bookings and registered accounts | Implemented | Admin dashboard |
+| Add theatre locations | API only | `POST /api/admin/theatres` |
+| Live card or UPI payment | Not part of this build | Booking confirmation is a demo record; no money is collected |
+| QR ticket validation | Not part of this build | Possible future enhancement |
+| Coupon engine | Not part of this build | Possible future enhancement |
+| Email or SMS notifications | Not part of this build | Requires an external provider |
+| Production cloud hosting | Not configured | Requires hosting, database and secret configuration |
 
-The project is intentionally transparent about what is and is not implemented. For a college demonstration, focus on the working customer booking lifecycle, admin catalogue/screening workflow and DBMS design.
+The admin dashboard should be demonstrated using the controls that are visibly present. The API-only operations can be tested with an API client and an administrator session. Do not present planned or API-only functionality as a dashboard feature.
