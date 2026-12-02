@@ -606,8 +606,6 @@ These are proposed enhancements and should not be considered implemented in the 
 
 **Database:** MySQL
 
-**Source Code:** [FTYASHBANSAL/AEROPASS](https://github.com/FTYASHBANSAL/AEROPASS)
-
 ---
 
 ## 👨‍💻 Conclusion
