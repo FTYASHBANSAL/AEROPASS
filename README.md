@@ -121,13 +121,5 @@ Sign in at /admin using that account.
 - GET /api/admin/stats, GET/POST/PUT/DELETE /api/admin/movies
 - GET/POST /api/admin/shows, GET /api/admin/bookings, GET /api/admin/users, GET/POST /api/admin/theatres
 
-## Testing
-Start the application and database, then open /api/health. Follow the end-to-end manual test plan in the project report. The booking flow should be checked with two customer accounts to demonstrate that a confirmed seat cannot be booked twice.
-
-## Limitations
-- **No live payment gateway:** the app does not collect real money.
-- **Local database required:** GitHub Pages cannot host the Express/MySQL backend.
-- **Development session store:** Express's default in-memory session store is used; a production deployment needs a persistent store, HTTPS, CSRF protection, rate limiting, logging and monitoring.
-- **Before academic submission:** run the app on your own computer, execute the test plan and capture genuine screenshots of the working pages.
 
 
