@@ -1,0 +1,4 @@
+# Ensure GitHub Linguist includes the project's source languages in the language breakdown.
+*.html linguist-detectable=true
+*.css linguist-detectable=true
+*.js linguist-detectable=true
