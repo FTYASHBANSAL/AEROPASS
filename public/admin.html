@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AeroPass Admin</title><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/admin.css"></head>
+<body class="admin-page">
+<header class="topbar"><a class="brand" href="/"><b class="mark">A</b>AERO<span>PASS</span></a><nav><a href="/">Customer portal</a><a href="/#movies">Movies</a></nav><div class="account"><span id="identity">Admin console</span><button class="btn outline" id="logout">Sign out</button></div></header>
+<main class="admin-shell">
+<section id="loginPanel" class="login-panel"><p class="eyebrow">AEROPASS MANAGEMENT</p><h1>Administrator sign in</h1><p class="muted">Use a registered AeroPass account whose role has been set to admin in MySQL.</p><form id="loginForm"><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required></label><button class="btn primary">Sign in</button><p id="loginError" class="error"></p></form></section>
+<section id="dashboard" class="hidden">
+<div class="admin-heading"><div><p class="eyebrow">CONTROL ROOM</p><h1>Dashboard overview</h1><p class="muted">Manage movies, screenings, customers and reservations.</p></div><button id="refresh" class="btn outline">Refresh ↻</button></div>
+<div id="stats" class="stats"></div>
+<div class="admin-grid">
+<section class="panel"><p class="eyebrow">CATALOGUE</p><h2>Add a movie</h2><form id="movieForm" class="admin-form">
+<label>Title<input name="title" required></label><label>Genre<input name="genre" value="Drama"></label><label>Language<input name="language" value="Hindi"></label><label>Duration (minutes)<input name="duration_minutes" type="number" min="1" value="120"></label><label>Rating (0–10)<input name="rating" type="number" min="0" max="10" step="0.1" value="8"></label><label>Release date<input name="release_date" type="date"></label><label class="wide">Poster URL<input name="poster_url" type="url"></label><label class="wide">Synopsis<textarea name="description" rows="3"></textarea></label><button class="btn primary">Add movie</button></form><div id="movieList" class="compact-list"></div></section>
+<section class="panel"><p class="eyebrow">SCREENING SCHEDULE</p><h2>Create a show</h2><form id="showForm" class="admin-form">
+<label>Movie<select id="movieSelect" name="movie_id" required></select></label><label>Theatre<select id="theatreSelect" name="theatre_id" required></select></label><label>Date<input name="show_date" type="date" required></label><label>Time<input name="show_time" type="time" required></label><label>Screen<input name="screen_name" value="Screen 1"></label><label>Ticket price<input name="ticket_price" type="number" min="1" value="180"></label><label>Seat capacity<input name="total_seats" type="number" min="1" value="60"></label><button class="btn primary">Create screening</button></form><div id="showList" class="compact-list"></div></section>
+</div>
+<section class="panel"><p class="eyebrow">RESERVATIONS</p><h2>Recent bookings</h2><div class="table-wrap"><table><thead><tr><th>Reference</th><th>Customer</th><th>Movie</th><th>Show</th><th>Seats</th><th>Total</th><th>Status</th></tr></thead><tbody id="bookings"></tbody></table></div></section>
+<section class="panel"><p class="eyebrow">CUSTOMERS</p><h2>Registered accounts</h2><div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Created</th></tr></thead><tbody id="users"></tbody></table></div></section>
+</section></main><div id="toast" class="toast"></div><script src="/js/admin.js"></script></body></html>
