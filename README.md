@@ -130,5 +130,4 @@ Start the application and database, then open /api/health. Follow the end-to-end
 - **Development session store:** Express's default in-memory session store is used; a production deployment needs a persistent store, HTTPS, CSRF protection, rate limiting, logging and monitoring.
 - **Before academic submission:** run the app on your own computer, execute the test plan and capture genuine screenshots of the working pages.
 
-## Reference
-Feature scope was informed by [MohitYadav-07/CinePass](https://github.com/MohitYadav-07/CinePass). AeroPass is independently implemented for academic learning and demonstration.
+
